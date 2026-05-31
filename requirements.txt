@@ -1,0 +1,29 @@
+# ============================================================
+# Bateau de Sauvetage Autonome - Dépendances Python
+# ============================================================
+# Installer avec: pip install -r requirements.txt
+
+# === IA & Vision ===
+ultralytics>=8.0.0          # YOLOv8 - détection de victimes
+opencv-python>=4.8.0        # Traitement image/vidéo
+numpy>=1.24.0               # Calculs numériques
+Pillow>=10.0.0              # Manipulation d'images
+
+# === Communication ===
+websockets>=12.0            # Serveur WebSocket
+aiohttp>=3.9.0              # HTTP async (API REST optionnelle)
+
+# === Hardware Raspberry Pi ===
+RPi.GPIO>=0.7.1             # Contrôle GPIO (PWM ESC/Servo)
+smbus2>=0.4.3               # Communication I2C (IMU MPU-6050)
+pyserial>=3.5               # UART (GPS, MPPT)
+
+# === GPS ===
+pynmea2>=1.19.0             # Parsing trames NMEA GPS
+
+# === Audio ===
+pygame>=2.5.0               # Lecture sons WAV
+
+# === Utilitaires ===
+python-dotenv>=1.0.0        # Variables d'environnement
+asyncio-mqtt>=0.16.0        # MQTT (optionnel, pour intégration IoT)
